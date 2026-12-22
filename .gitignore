@@ -1,11 +1,29 @@
+# Environment
 .env
-.env.*
-!.env.example
-node_modules/
+*.env.local
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .venv/
 venv/
-dist/
-build/
+.pytest_cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Uploads (keep sample seed docs optionally via ! exception)
+backend/uploads/quotations/user_*
+
+# Logs & OS
+*.log
 .DS_Store
+Thumbs.db
